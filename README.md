@@ -64,5 +64,132 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-EveryNurseJob is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://everynursejob.com/
+EveryNurseJob is a free online platform operated by Udbhav Agarwal from Canada, providing a comprehensive job board and reference tools for nurses, nursing students, and allied health workers across the United States. The site aggregates nursing and healthcare job listings, offers state‑by‑state licensing guides, certification information, salary data, and free continuing education resources, all without requiring user registration for browsing. It also supplies APIs for programmatic access to job data and utility tools.
+
+**Areas:** Company · Nursing · Jobs · Healthcare · API
+
+## EveryNurseJob on APIs.io
+
+Everything profiled for EveryNurseJob is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/everynursejob-com/](https://apis.io/providers/everynursejob-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [EveryNurseJob Jobs API](https://apis.io/apis/everynursejob-com/everynursejob-com-jobs-api/) — Search, counts, and job detail pages.
+- [EveryNurseJob MCP API](https://apis.io/apis/everynursejob-com/everynursejob-com-mcp-api/) — Streamable HTTP tools for MCP clients.
+- [EveryNurseJob Places API](https://apis.io/apis/everynursejob-com/everynursejob-com-places-api/) — US places for distance searches.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [EveryNurseJob Agentic Access](https://apis.io/agentic-access/everynursejob-com/everynursejob-com-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [JobsSearchResponse](https://apis.io/schemas/everynursejob-com/everynursejob-com-jobs-search-response/)
+- [JobsSummaryResponse](https://apis.io/schemas/everynursejob-com/everynursejob-com-jobs-summary-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Everynursejob Com Context](https://apis.io/jsonld/everynursejob-com/everynursejob-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [EveryNurseJob API Rules](https://apis.io/rules/everynursejob-com/everynursejob-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [EveryNurseJob Authentication](https://apis.io/security/everynursejob-com/everynursejob-com-authentication/)
+- [EveryNurseJob Domain Security](https://apis.io/security/everynursejob-com/everynursejob-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://everynursejob.com/)
+- [Documentation](https://everynursejob.com/api-docs/)
+- [API reference](https://everynursejob.com/openapi.json)
+- [Terms of service](https://everynursejob.com/terms/)
+- [Privacy policy](https://everynursejob.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 45.0** — developing · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 88.3 |
+| Contract quality | 68.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 17.0 |
+
+**Agent readiness 46.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | full |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 16.9** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/everynursejob-com/](https://apis.io/providers/everynursejob-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for EveryNurseJob: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/everynursejob-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
