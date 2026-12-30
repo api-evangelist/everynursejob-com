@@ -1,0 +1,29 @@
+aid: everynursejob-com
+name: EveryNurseJob
+description: 'EveryNurseJob is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/everynursejob-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-30'
+modified: '2026-12-30'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://everynursejob.com/
+- type: Documentation
+  url: https://everynursejob.com/api-docs/
+x-submission-notes: OWNER SUBMISSION. US nursing jobs API and MCP server, read-only, no authentication.
+  OpenAPI https://everynursejob.com/openapi.json; MCP https://everynursejob.com/mcp (search_jobs, get_job,
+  get_filters, show_job_cards); https://github.com/Udbhav8/everynursejob-mcp (MIT).
+x-submission-probe: 'probed 2026-12-30: OpenAPI 3.1.0, 5 paths; MCP initialize 200'
